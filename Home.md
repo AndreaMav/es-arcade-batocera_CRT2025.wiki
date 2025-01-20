@@ -13,3 +13,13 @@ Active specifications
 Video Support
 Marque Support
 Cleaned up layout of metadata
+
+# First Preview
+
+MAIN PAGE and Some Internal Theme Dedicated
+
+some examples:
+
+megadrive internal theme for system
+<img width="1046" alt="es-theme-batocera-2025-megadrive" src="https://github.com/user-attachments/assets/e09bcbb4-0461-40ab-892d-a904c4dedc57" />
+
