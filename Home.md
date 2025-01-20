@@ -23,6 +23,13 @@ MAIN PAGE and Some Internal Theme Dedicated
 
 some examples:
 
+Atari 2600 internal theme for system
+<img width="1181" alt="atari 2600" src="https://github.com/user-attachments/assets/da555ec5-d88a-4638-aead-1e9ea9c1fe95" />
+
+Amiga internal theme for system
+<img width="1074" alt="amiga" src="https://github.com/user-attachments/assets/ac87ae94-55c5-48e8-ad33-80f5a3d8bc75" />
+
+
 Daphne internal theme for system
 <img width="980" alt="es-theme-batocera2025-daphne" src="https://github.com/user-attachments/assets/90847454-12be-41ab-8626-5ed2fb6b9016" />
 
